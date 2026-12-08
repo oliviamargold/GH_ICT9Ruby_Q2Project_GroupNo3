@@ -1,0 +1,16 @@
+.navbar{
+    background-color: #4d8cda;
+    font-family: 'Roboto', sans-serif;
+    
+}
+body{
+    background-color: #969696;
+    font-family: 'Roboto', sans-serif;
+}
+select{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
